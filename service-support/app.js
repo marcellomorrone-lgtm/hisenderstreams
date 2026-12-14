@@ -32,6 +32,7 @@ processKicker:"In caso di guasto",processTitle:"Diretto. Strutturato. Tracciabil
 ctaKicker:"Service adatto a voi",ctaTitle:"Assistenza sicura.<br>Giorno dopo giorno.",ctaText:"Vi aiutiamo a definire il modello di supporto adatto alla struttura e all’infrastruttura.",footerClaim:"Soluzioni digitali per infrastrutture alberghiere moderne.",imprint:"Note legali",privacy:"Protezione dei dati"
 }};
 const languages=Object.keys(translations);
+for (const [lang, label] of Object.entries({"de":"Zur Startseite","en":"Back to home","fr":"Retour à l’accueil","it":"Torna alla home"})) translations[lang].navHome = label;
 const languageButtons=document.querySelectorAll("[data-lang]");
 function setLanguage(language){
  const lang=languages.includes(language)?language:"de";const dictionary=translations[lang];

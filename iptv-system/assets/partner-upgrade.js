@@ -245,6 +245,9 @@
     sections.forEach(function (section) { observer.observe(section); });
   }
 
+  var footerLinks = document.querySelector(".site-footer .footer-links");
+  if (footerLinks) footerLinks.querySelector("small").insertAdjacentHTML("afterend", '<a href="/premium-home/?lang=de">Zur Startseite</a>');
+
   repairAssetPaths();
   enhanceHub();
   enhancePartnerBand();
