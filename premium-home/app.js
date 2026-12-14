@@ -47,6 +47,8 @@ lanTitle:"LAN & switching",lanText:"Connessioni ben pianificate, componenti adat
 serviceKicker:"Un referente. Tre fasi.",lifecycleTitle:"Dalla prima analisi alla gestione stabile.",lifecycleLead:"Potete iniziare da ogni fase. La soluzione è più forte quando progettazione, realizzazione e assistenza sono pensate insieme.",checkTitle:"Analizzare",checkText:"Analisi sul posto, chiarimento delle esigenze, individuazione dei limiti e roadmap realistica.",connectTitle:"Realizzare",connectText:"Progettazione, configurazione, installazione coordinata, messa in servizio e consegna al team.",careTitle:"Assistere",careText:"Supporto personale, ottimizzazione mirata ed evoluzione quando struttura, ospiti o requisiti crescono.",
 scopeKicker:"Cosa colleghiamo",scopeTitle:"Infrastruttura ed esperienza da un’unica fonte.",scopeLead:"Non una raccolta di singoli dispositivi, ma un sistema complessivo comprensibile con responsabilità chiare.",infraScopeTitle:"Infrastruttura",scopeSegmentation:"Segmentazione della rete",scopeDocumentation:"Documentazione & consegna",experienceScopeTitle:"Esperienze digitali",scopeStreams:"Stream TV internazionali",scopeAutomation:"Interfacce & automazione",scopeNote:"L’ambito esatto viene adattato all’edificio, ai sistemi esistenti e al modello operativo.",serviceCtaKicker:"Il prossimo passo sensato",serviceCtaTitle:"Prima capire.<br>Poi collegare.",serviceCtaText:"Valutiamo insieme la vostra infrastruttura esistente e i vostri obiettivi."
 }};
+for(const [lang,words] of Object.entries(window.showcaseTranslations||{}))Object.assign(translations[lang],words);
+for(const [lang,words] of Object.entries(window.solutionTranslations||{}))Object.assign(translations[lang],words);
 const languages=Object.keys(translations);
 const languageButtons=document.querySelectorAll("[data-lang]");
 function setLanguage(language){
@@ -55,8 +57,14 @@ function setLanguage(language){
   document.documentElement.lang=lang==="de"?"de-CH":lang;
   document.querySelectorAll("[data-i18n]").forEach(element=>{const value=dictionary[element.dataset.i18n];if(value)element.innerHTML=value});
   languageButtons.forEach(button=>button.classList.toggle("active",button.dataset.lang===lang));
+  languageButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.lang===lang)));
   const url=new URL(window.location.href);url.searchParams.set("lang",lang);history.replaceState({},"",url);
+  document.querySelectorAll("a[data-site-link]").forEach(link=>{
+    const target=new URL(link.getAttribute("href"),location.href);
+    if(target.origin===location.origin){target.searchParams.set("lang",lang);link.href=target.pathname+target.search+target.hash}
+  });
   try{localStorage.setItem("hi-language",lang)}catch(e){}
+  document.dispatchEvent(new CustomEvent("hotelinnovativ:language",{detail:lang}));
 }
 languageButtons.forEach(button=>button.addEventListener("click",()=>setLanguage(button.dataset.lang)));
 let stored="";try{stored=localStorage.getItem("hi-language")||""}catch(e){}
