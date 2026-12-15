@@ -1,0 +1,142 @@
+html body footer.corporate-footer {
+  --footer-ink:#07130e;
+  --footer-muted:#5e7065;
+  margin:0;
+  padding:0;
+  display:block;
+  min-height:0;
+  background:#fff;
+  color:var(--footer-ink);
+  border-top:1px solid #dce2da;
+  font-family:"Open Sans",Arial,sans-serif;
+  scroll-margin-top:90px;
+}
+.corporate-footer .corporate-footer-grid {
+  box-sizing:border-box;
+  width:min(100% - 64px,1440px);
+  margin-inline:auto;
+  padding:clamp(48px,6vw,90px) 0 28px;
+  display:grid;
+  grid-template-columns:minmax(0,1.65fr) minmax(130px,.86fr) minmax(0,.83fr) minmax(0,.9fr);
+  align-items:start;
+  gap:clamp(24px,4vw,64px);
+}
+.corporate-footer .corporate-footer-intro {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  align-items:start;
+  gap:clamp(16px,2.15vw,34px);
+}
+.corporate-footer .corporate-footer-wordmark {
+  display:block;
+  width:min(100%,210px);
+  height:auto;
+  margin-top:8px;
+}
+.corporate-footer .corporate-footer-intro p {
+  margin:20px 0 0;
+  color:var(--footer-muted);
+  font-size:clamp(.94rem,1.2vw,1.27rem);
+  line-height:1.55;
+}
+.corporate-footer .corporate-footer-seal {
+  width:min(100%,190px);
+  aspect-ratio:1;
+  position:relative;
+  justify-self:center;
+  display:grid;
+  place-items:center;
+  align-content:center;
+  gap:10px;
+  isolation:isolate;
+}
+.corporate-footer .corporate-footer-seal img {
+  width:28%;
+  height:auto;
+}
+.corporate-footer .corporate-footer-seal span {
+  position:absolute;
+  top:47%;
+  left:50%;
+  width:75%;
+  aspect-ratio:1;
+  border-radius:50%;
+  border:1px solid #b7cf72;
+  pointer-events:none;
+  animation:corporate-footer-pulse 3.8s ease-out infinite;
+}
+.corporate-footer .corporate-footer-seal span:nth-child(2) { animation-delay:-1.9s; }
+.corporate-footer .corporate-footer-seal small {
+  position:absolute;
+  bottom:4%;
+  color:var(--footer-muted);
+  font-size:.61rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+.corporate-footer .corporate-footer-list {
+  display:flex;
+  flex-direction:column;
+  gap:13px;
+  font-size:clamp(.84rem,1vw,1rem);
+  min-width:0;
+}
+.corporate-footer .corporate-footer-list h2 {
+  margin:0 0 10px;
+  color:var(--footer-muted);
+  font-weight:400;
+  font-size:.72rem;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  line-height:1.45;
+}
+.corporate-footer .corporate-footer-list a,
+.corporate-footer .corporate-footer-legal a {
+  color:inherit;
+  text-decoration:none;
+  overflow-wrap:anywhere;
+  width:fit-content;
+}
+.corporate-footer .corporate-footer-list a:is(:hover,:focus-visible),
+.corporate-footer .corporate-footer-legal a:is(:hover,:focus-visible) {
+  color:#4e6812;
+  text-decoration:underline;
+  text-underline-offset:.2em;
+}
+.corporate-footer .corporate-footer-bottom {
+  grid-column:1/-1;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px 22px;
+  margin-top:clamp(12px,4vw,58px);
+  padding-top:22px;
+  border-top:1px solid #dce2da;
+  color:var(--footer-muted);
+  font-size:.72rem;
+  letter-spacing:.04em;
+}
+.corporate-footer .corporate-footer-legal{display:flex;flex-wrap:wrap;gap:12px 18px}
+@keyframes corporate-footer-pulse {
+  0% { opacity:.58;transform:translate(-50%,-50%) scale(.63); }
+  100% { opacity:0;transform:translate(-50%,-50%) scale(1.28); }
+}
+@media(max-width:1100px){
+  .corporate-footer .corporate-footer-intro{grid-template-columns:1fr;gap:8px}
+  .corporate-footer .corporate-footer-intro p{margin:0}
+}
+@media(max-width:820px){
+  .corporate-footer .corporate-footer-grid{width:calc(100% - 44px);grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:430px){
+  .corporate-footer .corporate-footer-grid{gap:26px 13px}
+  .corporate-footer .corporate-footer-seal{width:min(100%,134px)}
+  .corporate-footer .corporate-footer-list{font-size:.77rem}
+  .corporate-footer .corporate-footer-bottom{font-size:.65rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .corporate-footer .corporate-footer-seal span{animation:none;opacity:.38;transform:translate(-50%,-50%) scale(.83)}
+  .corporate-footer .corporate-footer-seal span:nth-child(2){transform:translate(-50%,-50%) scale(1.1);opacity:.18}
+}

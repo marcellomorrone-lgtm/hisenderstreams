@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digital Signage für Hotels mit Hotel Hub | Hotelinnovativ</title>
+<meta name="description" content="Wegweiser, Tagungsanzeigen und wechselnde Angebote für Ihr Hotel. Entdecken Sie Digital Signage mit Hotel Hub und Hotelinnovativ.">
+<link rel="stylesheet" href="/senderstreams-theme.css"><link rel="stylesheet" href="/corporate-footer.css"><link rel="stylesheet" href="/tour.css"><link rel="stylesheet" href="signage.css?v=kulinarik">
+<script defer src="signage.js?v=kulinarik"></script><script defer src="/tour.js"></script>
+</head>
+<body id="top">
+<header class="site-header">
+<a class="brand" href="/premium-home/" aria-label="Hotelinnovativ – zur Startseite"><img src="/premium-home/assets/hotelinnovativ-logo.png" alt="Hotelinnovativ"></a>
+<nav id="sections" aria-label="Seitennavigation"><a href="#alltag">Im Hotel</a><a href="#galerie">Galerie</a><a href="#hub">Hotel Hub</a><a href="#planung">Zeitplanung</a></nav>
+<a class="header-cta" href="#kontakt">Projekt besprechen　↗</a>
+<button id="menu" aria-expanded="false" aria-controls="sections" aria-label="Menü">☰</button>
+</header>
+<main>
+<section class="ds-intro">
+<div><p class="ds-label">Digital Signage für Hotels</p>
+<h1>Ihr Hotel.<br><span>Ihre Bühne.</span></h1>
+<p>Heute Abend spielt ein Pianist in der Lounge. Schon beim Ankommen sehen Ihre Gäste, was sie erwartet. Mit Hotel Hub planen Sie die Inhalte für jedes Display im Haus.</p>
+<a class="ds-btn" href="#alltag">Im Hotel erleben <b>↓</b></a><a class="ds-link" href="#planung">Zeitplan testen ↗</a></div>
+</section>
+<section class="ds-pad" id="alltag">
+<p class="ds-label">Ein Tag im Bellevue · Beispielhotel</p>
+<h2>Was steht <span>heute an?</span></h2>
+<div class="ds-scenes">
+<div class="ds-photos">
+<img src="galerie/abreise.webp" alt="Frühstück auf der Seeterrasse, Check-out und Gepäckaufbewahrung" class="active">
+<img src="galerie/raumwechsel.webp" alt="Das Design Forum findet neu im Saal Pilatus statt." aria-hidden="true" loading="lazy">
+<img src="galerie/spa.webp" alt="Ein freier Massagetermin um 16.30 Uhr für CHF 120" aria-hidden="true" loading="lazy">
+<img src="galerie/happy-hour.webp" alt="Happy Hour mit Spritz für CHF 9 von 17 bis 19 Uhr in der Hotelbar" aria-hidden="true" loading="lazy">
+</div>
+<div id="places" role="group" aria-label="Situation wählen">
+<button aria-pressed="true"><small>01　/　08.00 Uhr</small>Vor der Abreise <b>↗</b><span>Bis 10 Uhr frühstücken, bis 11 Uhr auschecken. Wer später abreist, kann das Gepäck an der Rezeption lassen.</span></button>
+<button aria-pressed="false"><small>02　/　09.45 Uhr</small>Raumwechsel <b>↗</b><span>Das Design Forum zieht kurzfristig um. Am Abzweig im Foyer sehen die Gäste den neuen Saal, die Etage und die Richtung.</span></button>
+<button aria-pressed="false"><small>03　/　15.00 Uhr</small>Termin frei <b>↗</b><span>Eine Massage ist kurzfristig verfügbar. Auf dem Weg zum Pool sehen Gäste Uhrzeit, Dauer und Preis. Sie buchen direkt am Spa-Empfang.</span></button>
+<button aria-pressed="false"><small>04　/　17.00 Uhr</small>Happy Hour <b>↗</b><span>Von 17 bis 19 Uhr kostet der Spritz an der Hotelbar CHF 9. Um 19 Uhr wechselt die Anzeige im Lift automatisch zum Abendmenü.</span></button>
+</div></div>
+</section>
+<section id="hub" class="ds-pad">
+<p class="ds-label">Hotel Hub</p>
+<h2>Viele Displays.<br><span>Ein Redaktionsplan.</span></h2>
+<div class="ds-features">
+<article><svg viewBox="0 0 48 48"><rect x="4" y="6" width="40" height="34" rx="4"/><path d="M4 15h40M19 15v25m6-8 6-7 5 5"/></svg><h3>Gestalten</h3><p>Ihr Team kombiniert Fotos, Texte, Logos und Videos im Browser per Drag-and-drop. So trägt auch das Türschild vor dem Seminarraum die Handschrift Ihres Hotels.</p></article>
+<article><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><path d="M24 11v14l9 5"/></svg><h3>Ausspielen</h3><p>Legen Sie fest, welche Displays eine Kampagne zeigen. Planen Sie einzelne Termine, tägliche Wechsel oder wiederkehrende Angebote für bestimmte Wochentage.</p></article>
+<article><svg viewBox="0 0 48 48"><path d="M4 24h10l6-14 8 28 6-14h10"/><circle cx="24" cy="24" r="21" stroke-dasharray="53 13" transform="rotate(18 24 24)"/></svg><h3>Aktuell halten</h3><p>Binden Sie passende Datenquellen für Wetter oder Abfahrtszeiten ein. Bei einem Netzausfall laufen lokal gespeicherte Kampagnen weiter. Live-Daten benötigen eine Verbindung.</p></article>
+</div>
+</section>
+<section id="planung" class="ds-pad">
+<div><p class="ds-label">Interaktive Beispielplanung</p>
+<h2>Im Lift.<br><span>Appetit geweckt.</span></h2>
+<p>Was sehen Ihre Gäste auf dem Weg ins Zimmer? Verschieben Sie die Uhrzeit und wechseln Sie vom Frühstück über die Mittagskarte zur Happy Hour und zum Abendmenü.</p>
+<label for="clock">Tageszeit <output id="time" for="clock">17.30 Uhr</output></label>
+<input type="range" id="clock" min="360" max="1290" value="1050" step="5">
+<div class="ds-times"><button data-at="480">Frühstück</button><button data-at="750">Mittag</button><button data-at="1050">Happy Hour</button><button data-at="1170">Abendmenü</button></div>
+</div>
+<div class="ds-room">
+<div class="ds-screen" aria-live="polite" aria-atomic="true"><div class="dish" aria-hidden="true"></div><div class="offer"><small></small><strong></strong><span></span><b></b></div></div>
+</div>
+</section>
+<section class="ds-pad" id="galerie"><p class="ds-label">Bildergalerie · Beispielhotel Bellevue</p><h2>Digital Signage <span>im Hotelalltag.</span></h2><div class="ds-gallery"><a href="galerie/lift.webp" aria-haspopup="dialog"><img loading="lazy" src="galerie/lift.webp" alt="Panoramalift mit zwei Displays für das Abendmenü und die Happy Hour"><span>Im Panoramalift · Abendmenü und Happy Hour</span></a>
+<a href="galerie/tagesprogramm.webp" aria-haspopup="dialog"><img loading="lazy" src="galerie/tagesprogramm-sm.webp" alt="Veranstaltungen und Wetter in Luzern auf einem Lobbydisplay"><span>Tagesprogramm</span></a>
+<a href="galerie/empfang.webp" aria-haspopup="dialog"><img loading="lazy" src="galerie/empfang-sm.webp" alt="Willkommensbildschirm mit Öffnungszeiten neben der Rezeption"><span>Empfang</span></a>
+<a href="galerie/konferenzplan.webp" aria-haspopup="dialog"><img loading="lazy" src="galerie/konferenzplan-sm.webp" alt="Tagungszeiten und Lageplan der Konferenzräume"><span>Tagungsübersicht</span></a>
+<a href="galerie/concierge.webp" aria-haspopup="dialog"><img loading="lazy" src="galerie/concierge-sm.webp" alt="Freistehende Informationssäule in der Hotelhalle"><span>Digitaler Concierge</span></a>
+<a href="galerie/touchscreen.webp" aria-haspopup="dialog"><img loading="lazy" src="galerie/touchscreen-sm.webp" alt="Ein Gast wählt Ausflüge am Touchscreen"><span>Interaktiver Hotelplan</span></a>
+<a href="galerie/outdoor.webp" aria-haspopup="dialog"><img loading="lazy" src="galerie/outdoor-sm.webp" alt="Digitale Ausflugsplakate an der Seepromenade"><span>Aussenwerbung</span></a>
+<a href="galerie/raumbelegung.webp" aria-haspopup="dialog"><img loading="lazy" src="galerie/raumbelegung-sm.webp" alt="Digitales Türschild vor dem Saal Rigi"><span>Raumbelegung</span></a>
+<a href="galerie/wegweiser.webp" aria-haspopup="dialog"><img loading="lazy" src="galerie/wegweiser-sm.webp" alt="Wegweiser zu Zimmern, Restaurant, Spa und Konferenzbereich"><span>Wegweiser</span></a></div></section><dialog id="ds-view" aria-labelledby="ds-caption"><img alt=""><div><button aria-label="Vorheriges Bild">←</button><span id="ds-caption" aria-live="polite"></span><button aria-label="Nächstes Bild">→</button><button aria-label="Schliessen" autofocus>×</button></div></dialog>
+<section id="kontakt" class="ds-pad">
+<p class="ds-label">Ihr Projekt</p><h2>Wo fragen Ihre Gäste<br><span>am häufigsten nach?</span></h2>
+<p>Zeigen Sie uns den Ort. Gemeinsam planen wir den ersten Bildschirm, die passenden Inhalte und den Ablauf für Ihr Team.</p>
+<a class="ds-btn" href="mailto:sales@hotelinnovativ.ch?subject=Digital%20Signage%20im%20Hotel">Projekt besprechen <b>↗</b></a>
+</section>
+</main>
+<footer class="corporate-footer" id="footer">
+  <div class="corporate-footer-grid">
+    <div class="corporate-footer-intro">
+      <a href="/premium-home/?lang=de"><img class="corporate-footer-wordmark" src="/premium-home/assets/hotelinnovativ-logo.png" width="2525" height="753" alt="Hotelinnovativ – proud to serve you" loading="lazy"></a>
+      <p>Vom Weg zum Tagungsraum bis zum Apéro an der Bar. Ihr Haus zeigt, was gerade zählt.</p>
+    </div>
+    <div class="corporate-footer-seal">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span>
+      <img src="/premium-home/assets/hotelinnovativ-pictogram.png" alt="" loading="lazy">
+      <small>Proud to serve you</small>
+    </div>
+    <nav class="corporate-footer-list" aria-labelledby="corporate-footer-discover">
+      <h2 id="corporate-footer-discover">Entdecken</h2>
+      <a href="/premium-home/?lang=de">Zur Startseite</a>
+      <a href="#alltag">Im Hotel</a>
+      <a href="#hub">Hotel Hub</a>
+      <a href="#planung">Zeitplanung</a>
+      <a href="#kontakt">Projekt besprechen</a>
+    </nav>
+    <div class="corporate-footer-list">
+      <h2>Kontakt</h2>
+      <a href="mailto:sales@hotelinnovativ.ch">sales@hotelinnovativ.ch</a>
+      <a href="tel:+41417666868">+41 41 766 68 68</a>
+      <a href="https://www.hotelinnovativ.ch/">hotelinnovativ.ch <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="corporate-footer-bottom">
+      <span>© <span id="year">2026</span> Hotelinnovativ AG · Baar, <span>Schweiz</span></span>
+      <div class="corporate-footer-legal"><a href="https://www.hotelinnovativ.ch/impressum/">Impressum</a><a href="https://www.hotelinnovativ.ch/datenschutz/">Datenschutz</a></div>
+      <span>Digital Signage · Hotelinnovativ</span>
+    </div>
+  </div>
+</footer>
+</body></html>
+
+
+

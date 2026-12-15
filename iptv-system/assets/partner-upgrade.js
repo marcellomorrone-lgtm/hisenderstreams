@@ -5,12 +5,20 @@
   root.classList.add("motion-ready", "static-iptv");
 
   var partners = [
-    ["Samsung", "partner-samsung", "https://commons.wikimedia.org/wiki/Special:Redirect/file/Samsung_wordmark.svg"],
-    ["LG", "partner-lg", "https://commons.wikimedia.org/wiki/Special:Redirect/file/LG_Electronics_Logo_(modern).svg"],
-    ["Loewe", "partner-loewe", "https://commons.wikimedia.org/wiki/Special:Redirect/file/LOEWE-Logo.svg"],
-    ["Uniguest", "partner-uniguest", "https://uniguest.com/wp-content/uploads/2022/05/Uniguest-Group-Logo.png"]
+    ["Amadeus", "amadeus.svg"],
+    ["Oracle Hospitality", "oracle-hospitality.svg"],
+    ["Shiji", "shiji.svg"],
+    ["Flexkeeping", "flexkeeping.svg"],
+    ["Mews", "mews.svg"],
+    ["Roomio", "roomio.svg"],
+    ["Planet", "planet.svg"],
+    ["ASSA ABLOY", "assa-abloy.svg"],
+    ["ChatGPT", "chatgpt.svg"],
+    ["Stripe", "stripe.svg"],
+    ["Samsung", "samsung.svg"],
+    ["Uniguest", "uniguest.svg"],
+    ["LG Electronics", "lg-electronics.svg"]
   ];
-  var nodeMarks = ["PMS", "TV", "CAST", "CMS", "SVC", "DATA"];
   var clamp = function (value, min, max) { return Math.min(max, Math.max(min, value)); };
 
   function repairAssetPaths() {
@@ -21,27 +29,9 @@
     });
   }
 
-  function enhanceHub() {
-    var hub = document.querySelector(".hub-network");
-    if (!hub || hub.dataset.premiumHub === "true") return;
-    hub.dataset.premiumHub = "true";
-    hub.insertAdjacentHTML("afterbegin", '<div class="hub-aurora" aria-hidden="true"></div>');
-    var thirdRadar = hub.querySelector(".hub-radar.r3");
-    if (thirdRadar) thirdRadar.insertAdjacentHTML("afterend", '<div class="hub-orbit hub-orbit-inner" aria-hidden="true"><i></i><i></i><i></i></div><div class="hub-orbit hub-orbit-outer" aria-hidden="true"><i></i><i></i></div><div class="hub-radar-sweep" aria-hidden="true"></div>');
-    var center = hub.querySelector(".hub-center");
-    if (center) {
-      center.insertAdjacentHTML("afterbegin", '<span class="hub-center-halo"></span>');
-      center.insertAdjacentHTML("beforeend", "<em>CONNECTED</em>");
-    }
-    hub.querySelectorAll(".hub-satellite i").forEach(function (icon, index) {
-      icon.innerHTML = "<b>" + (nodeMarks[index] || "LINK") + "</b>";
-    });
-    hub.insertAdjacentHTML("beforeend", '<div class="data-pulse p4"></div>');
-  }
-
   function partnerGroup(hidden) {
-    return '<div class="partner-group"' + (hidden ? ' aria-hidden="true"' : "") + '>' + partners.map(function (partner) {
-      return '<span class="partner-logo ' + partner[1] + '"><img src="' + partner[2] + '" alt="' + (hidden ? "" : partner[0]) + '" decoding="async"><b>' + partner[0] + '</b></span>';
+    return '<div class="partner-group"' + (hidden ? ' aria-hidden="true" inert' : "") + '>' + partners.map(function (partner) {
+      return '<span class="partner-logo"><img src="/iptv-system/assets/integration-logos/' + partner[1] + '" alt="' + (hidden ? "" : partner[0]) + '" decoding="async"><b>' + partner[0] + '</b></span>';
     }).join("") + "</div>";
   }
 
@@ -49,7 +39,7 @@
     var band = document.querySelector(".integration-band");
     if (!band || band.dataset.partnerUpgrade === "true") return;
     band.dataset.partnerUpgrade = "true";
-    band.innerHTML = '<small>NAHTLOS VERBUNDEN · TECHNOLOGIEPARTNER</small><div class="partner-marquee" aria-label="Technologiepartner Samsung, LG, Loewe und Uniguest"><div class="partner-track">' + partnerGroup(false) + partnerGroup(true) + '</div></div><p>Hospitality-Technologie, die mit führenden TV-Marken und Uniguest als Plattform zusammenspielt.</p>';
+    band.innerHTML = '<small>NAHTLOS VERBUNDEN · TECHNOLOGIEPARTNER</small><div class="partner-marquee" role="region" aria-label="Technologiepartner und Integrationen" tabindex="0"><div class="partner-track">' + partnerGroup(false) + partnerGroup(true) + '</div></div><p>Hotel Hub verbindet Ihre TV-Geräte mit den Systemen Ihres Hotels.</p>';
     band.querySelectorAll(".partner-logo img").forEach(function (image) {
       image.addEventListener("error", function () {
         image.style.display = "none";
@@ -245,11 +235,7 @@
     sections.forEach(function (section) { observer.observe(section); });
   }
 
-  var footerLinks = document.querySelector(".site-footer .footer-links");
-  if (footerLinks) footerLinks.querySelector("small").insertAdjacentHTML("afterend", '<a href="/premium-home/?lang=de">Zur Startseite</a>');
-
   repairAssetPaths();
-  enhanceHub();
   enhancePartnerBand();
   setupReveal();
   setupMobileMenu();

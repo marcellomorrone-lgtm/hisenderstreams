@@ -4,7 +4,7 @@ window.showcaseTranslations={
     "tvTitle": "Gastfreundschaft beginnt<br>auch auf dem Bildschirm.",
     "tvLead": "Begrüssen Sie Ihre Gäste in Ihrer Markenwelt. Verbinden Sie Unterhaltung, Hotelinformationen und Angebote zu einem TV-Erlebnis, das zu Ihrem Haus passt.",
     "tvLink": "Hotel-TV entdecken",
-    "tvDemo": "IPTV-Designs unseres Technologiepartners Uniguest.",
+    "tvDemo": "IPTV-Designs unseres Technologiepartners.",
     "pauseMotion": "Animation pausieren",
     "resumeMotion": "Animation fortsetzen",
     "tvBottom": "Individuelles Design. Zentrale Inhalte. Ein stimmiger Auftritt.",
@@ -15,14 +15,14 @@ window.showcaseTranslations={
     "brandsNote": "Eine Auswahl unserer Kunden und Hotelgruppen-Partnerschaften.",
     "customerHotels": "Eine Auswahl unserer Hotelkunden",
     "partnerGroups": "Hotelgruppen · Technologie- und Integrationspartnerschaften",
-    "sourceLink": "Uniguest-Demos ansehen ↗"
+    "sourceLink": "Demos ansehen ↗"
   },
   "en": {
     "tvKicker": "Your hotel. Your look. Your TV.",
     "tvTitle": "Hospitality starts<br>on screen, too.",
     "tvLead": "Welcome guests into your brand. Bring entertainment, hotel information and offers together in a TV experience designed around your property.",
     "tvLink": "Explore hotel TV",
-    "tvDemo": "IPTV designs from our technology partner Uniguest.",
+    "tvDemo": "IPTV designs from our technology partner.",
     "pauseMotion": "Pause animation",
     "resumeMotion": "Resume animation",
     "tvBottom": "Individual design. Central content. A consistent experience.",
@@ -33,14 +33,14 @@ window.showcaseTranslations={
     "brandsNote": "A selection of our customers and hotel group partnerships.",
     "customerHotels": "A selection of our hotel customers",
     "partnerGroups": "Hotel groups · Technology and integration partnerships",
-    "sourceLink": "Explore Uniguest demos ↗"
+    "sourceLink": "Explore demos ↗"
   },
   "fr": {
     "tvKicker": "Votre hôtel. Votre style. Votre TV.",
     "tvTitle": "L’hospitalité commence<br>aussi à l’écran.",
     "tvLead": "Accueillez vos hôtes dans votre univers. Réunissez divertissement, informations et offres dans une expérience TV adaptée à votre établissement.",
     "tvLink": "Découvrir la TV hôtelière",
-    "tvDemo": "Designs IPTV de notre partenaire technologique Uniguest.",
+    "tvDemo": "Designs IPTV de notre partenaire technologique.",
     "pauseMotion": "Suspendre l’animation",
     "resumeMotion": "Reprendre l’animation",
     "tvBottom": "Design individuel. Contenus centralisés. Expérience cohérente.",
@@ -51,14 +51,14 @@ window.showcaseTranslations={
     "brandsNote": "Une sélection de nos clients et de nos partenariats avec des groupes hôteliers.",
     "customerHotels": "Une sélection de nos clients hôteliers",
     "partnerGroups": "Groupes hôteliers · Partenariats technologiques et d’intégration",
-    "sourceLink": "Découvrir les démos Uniguest ↗"
+    "sourceLink": "Découvrir les démos ↗"
   },
   "it": {
     "tvKicker": "Il vostro hotel. Il vostro stile. La vostra TV.",
     "tvTitle": "L’ospitalità inizia<br>anche sullo schermo.",
     "tvLead": "Accogliete gli ospiti nel vostro mondo. Unite intrattenimento, informazioni e offerte in un’esperienza TV progettata per la vostra struttura.",
     "tvLink": "Scopri la TV per hotel",
-    "tvDemo": "Design IPTV del nostro partner tecnologico Uniguest.",
+    "tvDemo": "Design IPTV del nostro partner tecnologico.",
     "pauseMotion": "Pausa animazione",
     "resumeMotion": "Riprendi animazione",
     "tvBottom": "Design individuale. Contenuti centralizzati. Un’esperienza coerente.",
@@ -69,6 +69,6 @@ window.showcaseTranslations={
     "brandsNote": "Una selezione dei nostri clienti e delle collaborazioni con gruppi alberghieri.",
     "customerHotels": "Una selezione dei nostri clienti alberghieri",
     "partnerGroups": "Gruppi alberghieri · Partnership tecnologiche e di integrazione",
-    "sourceLink": "Scopri le demo Uniguest ↗"
+    "sourceLink": "Scopri le demo ↗"
   }
 };
