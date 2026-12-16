@@ -28,6 +28,7 @@
       fr: ['Solutions', 'Chaînes TV en streaming'],
       it: ['Soluzioni', 'Canali TV in streaming']
     };
+    const sectionLabels = { de:'Auf dieser Seite', en:'On this page', fr:'Sur cette page', it:'In questa pagina' };
     const footer = document.querySelector('footer.corporate-footer');
     if(current===5 && !subpage){
       function attachCoax(){
@@ -88,6 +89,18 @@
       if (header.classList.contains('team-header')) {
         header.querySelector('nav a[href$="#solutions"]')?.remove();
       }
+      const nav = header.querySelector(':scope > nav:not([data-site-language])');
+      if (nav && !nav.classList.contains('hi-section-nav')) {
+        const links = [...nav.children];
+        const split = links.length === 1 ? 0 : Math.ceil(links.length / 2);
+        const left = document.createElement('span');
+        const right = document.createElement('span');
+        left.className = 'hi-nav-left';
+        right.className = 'hi-nav-right';
+        links.forEach((link, index) => (index < split ? left : right).append(link));
+        nav.classList.add('hi-section-nav');
+        nav.append(left,right);
+      }
       if (header.querySelector(':scope > :is(.mobile-menu, .menu-toggle, #menu)')) {
         header.classList.add('hi-has-local-menu');
       }
@@ -101,6 +114,7 @@
       button.addEventListener('click', () => panel.showModal());
       header.classList.add('hi-site-header');
       (header.querySelector(':scope > :is(.brand, .original-logo)') || header.firstElementChild)?.after(button);
+      document.dispatchEvent(new Event('hotelinnovativ:header-ready'));
     }
     function render() {
       const lang = document.documentElement.lang.slice(0,2);
@@ -126,6 +140,28 @@
       const headerLabel = document.querySelector('.hi-header-picker span');
       if (headerLabel) headerLabel.textContent = solutions;
     }
+    function addSectionLinks() {
+      panel.querySelector('.hi-map-sections')?.remove();
+      const links = document.querySelectorAll('header .hi-section-nav a[href^="#"]');
+      if (!links.length) return;
+      const section = document.createElement('details');
+      section.className = 'hi-map-sections';
+      const summary = document.createElement('summary');
+      summary.textContent = sectionLabels[document.documentElement.lang.slice(0,2)] || sectionLabels.de;
+      section.append(summary);
+      for (const source of links) {
+        const link = document.createElement('a');
+        link.href = source.hash;
+        link.textContent = source.textContent;
+        link.addEventListener('click', event => {
+          event.preventDefault();
+          panel.close();
+          location.hash = link.hash;
+        });
+        section.append(link);
+      }
+      panel.querySelector('.hi-map-links').before(section);
+    }
     attachPicker();
     render();
     window.addEventListener('load',attachPicker,{once:true});
@@ -134,6 +170,7 @@
       if(e.target.closest('[aria-current]')) { e.preventDefault(); panel.close(); window.scrollTo(0,0); }
       if(e.target === panel){ const r=panel.getBoundingClientRect(); if(e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) panel.close(); }
     });
+    panel.addEventListener('toggle', () => { if (panel.open) addSectionLinks(); });
     document.addEventListener('keydown', e => {
       if(e.altKey && !e.ctrlKey && !e.metaKey && e.code === 'KeyL' && !e.repeat && !document.querySelector('dialog[open]')) {
         e.preventDefault(); panel.showModal();

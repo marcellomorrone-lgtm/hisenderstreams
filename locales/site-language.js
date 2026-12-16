@@ -27,13 +27,7 @@
   function updatePicker() {
     if (!picker) return;
     picker.setAttribute('aria-label', labels[language]);
-    for (const link of picker.querySelectorAll('a')) {
-      const url = new URL(location.href);
-      url.searchParams.set('lang', link.hreflang);
-      link.href = url.pathname + url.search + url.hash;
-      if (link.hreflang === language) link.setAttribute('aria-current', 'true');
-      else link.removeAttribute('aria-current');
-    }
+    picker.value = language;
   }
 
   function chosenLanguage() {
@@ -180,21 +174,29 @@
     if (started) return;
     started = true;
     if (!nativeButtons.length && !isTv) {
-      picker = document.createElement('nav');
+      picker = document.createElement('select');
       picker.className = 'site-language';
       picker.dataset.siteLanguage = '';
       for (const [value, name] of Object.entries(languages)) {
-        const link = document.createElement('a');
-        link.textContent = value.toUpperCase();
-        link.hreflang = value;
-        link.lang = value;
-        link.setAttribute('aria-label', name);
-        picker.append(link);
+        const option = new Option(value.toUpperCase(), value);
+        option.lang = value;
+        option.title = name;
+        picker.add(option);
       }
+      picker.addEventListener('change', () => {
+        const url = new URL(location.href);
+        url.searchParams.set('lang', picker.value);
+        location.assign(url);
+      });
       const main = document.querySelector('main');
       if (main) main.before(picker);
       else document.body.prepend(picker);
-      addEventListener('hashchange', updatePicker);
+      function placeInHeader() {
+        const header = document.querySelector('header:has(> .hi-header-picker)');
+        if (header && picker.parentElement !== header) header.append(picker);
+      }
+      placeInHeader();
+      document.addEventListener('hotelinnovativ:header-ready', placeInHeader);
     }
     if (nativeButtons.length) {
       document.addEventListener('hotelinnovativ:language', event => {
