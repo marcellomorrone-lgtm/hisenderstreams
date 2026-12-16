@@ -11,26 +11,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../premium-home/style.css">
   <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="/senderstreams-theme.css"><link rel="stylesheet" href="/corporate-footer.css"><link rel="stylesheet" href="/tour.css"><script defer src="/tour.js"></script></head>
-<body class="support-page" data-page="support">
+<link rel="stylesheet" href="/senderstreams-theme.css"><link rel="stylesheet" href="/corporate-footer.css"><link rel="stylesheet" href="/tour.css?v=loesungsmenue"><script defer src="/tour.js?v=loesungsmenue"></script><link rel="stylesheet" href="support-design.css"><link rel="stylesheet" href="/locales/site-language.css">
+<script defer src="/locales/site-language.js"></script>
+</head>
+<body class="support-page" data-page="support"><a class="hi-skip" href="#top">Zum Hauptinhalt</a>
   <div class="scroll-progress" aria-hidden="true"><span id="progress"></span></div>
   <header class="site-header" id="header">
     <a class="brand" href="../premium-home/" aria-label="Hotelinnovativ Startseite"><img src="../premium-home/assets/hotelinnovativ-logo.png" alt="Hotelinnovativ — proud to serve you"></a>
     <nav class="desktop-nav" aria-label="Hauptnavigation">
-      <div class="nav-solutions">
-        <button class="solutions-trigger" type="button" aria-expanded="false" aria-controls="solutions-menu">
-          <span class="trigger-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <span data-i18n="navSolutions">Lösungen</span><b aria-hidden="true">⌄</b>
-        </button>
-        <div class="solutions-menu" id="solutions-menu" aria-label="Themenwelten">
-          <a href="../iptv-system/"><span>01</span><strong>IPTV</strong><b>↗</b></a>
-          <a href="../?design=20260720v6"><span>02</span><strong>TV-Senderstreams</strong><b>↗</b></a>
-          <a href="../guest-journey-3d/"><span>03</span><strong>Guest Journey</strong><b>↗</b></a>
-          <a href="/digital-signage/"><span>04</span><strong>Digital Signage</strong><b>↗</b></a>
-          <a href="/netzwerk/"><span>05</span><strong data-i18n="networkTitle">Netzwerk</strong><b>↗</b></a>
-          <a href="#top"><span>06</span><strong data-i18n="serviceTitle">Service</strong><b>↗</b></a>
-        </div>
-      </div>
+      <a class="hi-picker" href="/premium-home/#solutions" aria-haspopup="dialog" aria-controls="hi-map"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span data-i18n="navSolutions">Lösungen</span></a>
       <a class="nav-secondary" href="#sla" data-i18n="navSla">SLA-Modelle</a>
     </nav>
     <div class="header-actions">
@@ -39,7 +28,7 @@
     </div>
   </header>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
     <section class="support-hero">
       <div class="support-hero-grid" aria-hidden="true"></div>
       <div class="support-hero-copy reveal visible">
@@ -51,14 +40,6 @@
           <a class="button button-quiet" href="mailto:sales@hotelinnovativ.ch?subject=Service%20%26%20Support"><span data-i18n="heroCtaSecondary">Service besprechen</span><span>↗</span></a>
         </div>
       </div>
-      <div class="service-pulse reveal visible" aria-hidden="true">
-        <div class="pulse-ring pulse-ring-a"></div><div class="pulse-ring pulse-ring-b"></div><div class="pulse-ring pulse-ring-c"></div>
-        <div class="pulse-core"><i></i><span>HI</span><small>ONLINE</small></div>
-        <span class="pulse-node node-local">LOCAL · CH</span>
-        <span class="pulse-node node-remote">REMOTE</span>
-        <span class="pulse-node node-basic">5 × 10</span>
-        <span class="pulse-node node-premium">7 / 24</span>
-      </div>
       <div class="hero-status"><i></i><span data-i18n="heroStatus">Persönlich erreichbar · strukturiert eskaliert</span></div>
     </section>
 
@@ -67,22 +48,21 @@
         <div><span class="kicker" data-i18n="benefitKicker">Warum Hotelinnovativ</span><h2 id="benefits-title" data-i18n="benefitTitle">Nähe, die im Störungsfall zählt.</h2></div>
         <p data-i18n="benefitLead">Kurze Wege und ein Partner, der Ihre Lösung kennt, reduzieren Reibungsverluste — vom ersten Anruf bis zur dokumentierten Behebung.</p>
       </div>
-      <div class="benefit-grid">
-        <article class="benefit-card reveal"><span>01</span><i class="benefit-icon local-icon"></i><h3 data-i18n="benefitOneTitle">Schweizer Ansprechpartner</h3><p data-i18n="benefitOneText">Direkte Kommunikation, klare Zuständigkeit und persönliche Begleitung.</p></article>
-        <article class="benefit-card reveal"><span>02</span><i class="benefit-icon system-icon"></i><h3 data-i18n="benefitTwoTitle">Kenntnis Ihrer Systeme</h3><p data-i18n="benefitTwoText">Support mit Kontext statt jedes Mal bei null zu beginnen.</p></article>
-        <article class="benefit-card reveal"><span>03</span><i class="benefit-icon remote-icon"></i><h3 data-i18n="benefitThreeTitle">Remote zuerst</h3><p data-i18n="benefitThreeText">Analyse und Fehlerbehebung beginnen schnell und ohne unnötige Anfahrt.</p></article>
-        <article class="benefit-card reveal"><span>04</span><i class="benefit-icon scale-icon"></i><h3 data-i18n="benefitFourTitle">Passendes SLA</h3><p data-i18n="benefitFourText">Basic für planbaren Bedarf oder 7/24 für hohe Verfügbarkeit.</p></article>
+      <div class="support-overview"><img loading="lazy" src="team.webp" alt="IT-Team bei der Systemprüfung im Technikraum"><div class="benefit-grid">
+        <article class="benefit-card reveal"><span>01</span><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v5a4 4 0 0 1-4 4h-4 M4 11h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 1-2 M20 11h-3v7h2a2 2 0 0 0 2-2v-3a2 2 0 0 0-1-2"/></svg><h3 data-i18n="benefitOneTitle">Schweizer Ansprechpartner</h3><p data-i18n="benefitOneText">Direkte Kommunikation, klare Zuständigkeit und persönliche Begleitung.</p></article>
+        <article class="benefit-card reveal"><span>02</span><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><h3 data-i18n="benefitTwoTitle">Kenntnis Ihrer Systeme</h3><p data-i18n="benefitTwoText">Support mit Kontext statt jedes Mal bei null zu beginnen.</p></article>
+        <article class="benefit-card reveal"><span>03</span><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M9 17H3V4h18v8M7 21h6M10 17v4M13 12l8 3-3 1 3 4-2 1-3-4-2 3z"/></svg><h3 data-i18n="benefitThreeTitle">Remote zuerst</h3><p data-i18n="benefitThreeText">Analyse und Fehlerbehebung beginnen schnell und ohne unnötige Anfahrt.</p></article>
+        <article class="benefit-card reveal"><span>04</span><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2l8 3v6q0 7-8 11-8-4-8-11V5zM8 11l3 3 5-6"/></svg><h3 data-i18n="benefitFourTitle">Passendes SLA</h3><p data-i18n="benefitFourText">Basic für planbaren Bedarf oder 7/24 für hohe Verfügbarkeit.</p></article>
       </div>
-    </section>
-
-    <section class="sla-section section" id="sla" aria-labelledby="sla-title">
+    </div></section>
+<section class="sla-section section" id="sla" aria-labelledby="sla-title">
       <div class="section-heading reveal">
         <div><span class="kicker light" data-i18n="slaKicker">Zwei Service-Level</span><h2 id="sla-title" data-i18n="slaTitle">Der Support, der zu Ihrem Betrieb passt.</h2></div>
         <p data-i18n="slaLead">Wählen Sie die Abdeckung nach Betriebsmodell, interner Organisation und Verfügbarkeitsanforderung.</p>
       </div>
       <div class="sla-grid">
         <article class="sla-card sla-basic reveal">
-          <div class="sla-top"><div class="sla-symbol basic-symbol"><i></i></div><span>SUPPORT BASIC</span></div>
+          <div class="sla-top"><div class="sla-symbol"><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v13H3V7a2 2 0 0 1 2-2M7 3v4M17 3v4M3 10h18M9 15l2 2 4-4"/></svg></div><span>SUPPORT BASIC</span></div>
           <h3>Support Basic</h3>
           <strong data-i18n="basicSchedule">5 Tage × 10 Stunden</strong>
           <ul>
@@ -96,7 +76,7 @@
           <a href="mailto:sales@hotelinnovativ.ch?subject=Support%20Basic"><span data-i18n="requestBasic">Basic anfragen</span><b>↗</b></a>
         </article>
         <article class="sla-card sla-premium reveal">
-          <div class="sla-top"><div class="sla-symbol premium-symbol"><i></i><b></b></div><span>SUPPORT 7/24</span></div>
+          <div class="sla-top"><div class="sla-symbol"><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2-5.6L3 9M3 4v5h5M12 7v5l4 2"/></svg></div><span>SUPPORT 7/24</span></div>
           <h3>Support 7/24</h3>
           <strong data-i18n="premiumSchedule">24 Stunden am Tag · 7 Tage die Woche</strong>
           <ul>
@@ -113,12 +93,12 @@
     </section>
 
     <section class="support-process section">
-      <div class="process-intro reveal"><span class="kicker" data-i18n="processKicker">Im Störungsfall</span><h2 data-i18n="processTitle">Direkt. Strukturiert. Nachvollziehbar.</h2><p data-i18n="processLead">Ein klarer Ablauf verhindert, dass wertvolle Zeit zwischen Zuständigkeiten verloren geht.</p></div>
+      <div class="process-intro reveal"><span class="kicker" data-i18n="processKicker">Im Störungsfall</span><h2 data-i18n="processTitle">Direkt. Strukturiert. Nachvollziehbar.</h2><p data-i18n="processLead">Ein klarer Ablauf verhindert, dass wertvolle Zeit zwischen Zuständigkeiten verloren geht.</p><img loading="lazy" src="rack.webp" alt="Netzwerkanschlüsse im Serverschrank"></div>
       <div class="process-line reveal">
-        <article><span>01</span><h3 data-i18n="processOneTitle">Erreichen</h3><p data-i18n="processOneText">Der Fall landet beim richtigen Ansprechpartner.</p></article>
-        <article><span>02</span><h3 data-i18n="processTwoTitle">Analysieren</h3><p data-i18n="processTwoText">Remote-Diagnose und gezielte Fehlerbehebung.</p></article>
-        <article><span>03</span><h3 data-i18n="processThreeTitle">Eskalieren</h3><p data-i18n="processThreeText">Kritische Fälle folgen einem klaren Eskalationsweg.</p></article>
-        <article><span>04</span><h3 data-i18n="processFourTitle">Dokumentieren</h3><p data-i18n="processFourText">Lösung und nächste Schritte bleiben transparent.</p></article>
+        <article><span><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 3h3l1 5-3 2a17 17 0 0 0 7 7l2-3 5 1v3q0 4-5 3Q6 18 3 8 2 3 6 3z"/></svg></span><h3 data-i18n="processOneTitle">Erreichen</h3><p data-i18n="processOneText">Der Fall landet beim richtigen Ansprechpartner.</p></article>
+        <article><span><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6M6 10h2l2-3 2 6 1-3h1"/></svg></span><h3 data-i18n="processTwoTitle">Analysieren</h3><p data-i18n="processTwoText">Remote-Diagnose und gezielte Fehlerbehebung.</p></article>
+        <article><span><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 20h5v-5h5v-5h7M15 4h6v6M21 4l-9 9"/></svg></span><h3 data-i18n="processThreeTitle">Eskalieren</h3><p data-i18n="processThreeText">Kritische Fälle folgen einem klaren Eskalationsweg.</p></article>
+        <article><span><svg class="hi-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 3h9l4 4v14H5V3h1M14 3v6h5M8 13h8M8 17h5"/></svg></span><h3 data-i18n="processFourTitle">Dokumentieren</h3><p data-i18n="processFourText">Lösung und nächste Schritte bleiben transparent.</p></article>
       </div>
     </section>
 

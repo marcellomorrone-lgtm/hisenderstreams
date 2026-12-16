@@ -12,6 +12,17 @@ fs.copyFileSync('index.html','tv-senderstreams/index.html');
 let home=fs.readFileSync('premium-home/index.html','utf8')
  .replace(/(src|href)="(?=[a-zA-Z0-9-]+(?:\/|\.(?:css|js)))/g,'$1="/premium-home/')
  .replace(/srcset="([^"]+)"/g,(_,v)=>'srcset="'+v.replace(/(^|,\s*)assets\//g,'$1/premium-home/assets/')+'"');
+home = home.replace('</head>', [
+  '<link rel="canonical" href="https://hotelinnovativ.pages.dev/">',
+  '<meta property="og:type" content="website">',
+  '<meta property="og:site_name" content="Hotelinnovativ">',
+  '<meta property="og:title" content="Hotelinnovativ | Digitale Lösungen für Hotels">',
+  '<meta property="og:description" content="Vom ersten Gästekontakt bis zum laufenden Betrieb. Entdecken Sie sechs Lösungen für Ihr Hotel.">',
+  '<meta property="og:url" content="https://hotelinnovativ.pages.dev/">',
+  '<meta property="og:image" content="https://hotelinnovativ.pages.dev/premium-home/assets/scene-lobby.webp">',
+  '<meta property="og:image:alt" content="Reisende in einer Hotellobby">',
+  '</head>'
+].join('\n'));
 fs.writeFileSync('index.html',home);
 for(const file of fs.readdirSync('.',{recursive:true})){
  if(!file.endsWith('.html') && file!=='tour.js') continue;

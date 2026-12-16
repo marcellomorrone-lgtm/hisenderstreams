@@ -162,3 +162,81 @@ html body footer .footer-brand > img {
   }
   html, html body { overflow-x: clip; }
 }
+.hi-skip {
+  position: fixed;
+  z-index: 10000;
+  top: 8px;
+  left: max(8px, env(safe-area-inset-left));
+  padding: 12px 18px;
+  border-radius: 9px;
+  color: #101b12;
+  background: #e0f5b7;
+  font-weight: 600;
+  transform: translateY(calc(-100% - 16px));
+}
+.hi-skip:focus { transform: none; }
+html { scroll-padding-top: 84px; }
+.journey-index a[aria-current="step"] { border-color: #6f8f20; background: #eef5dc; }
+/* Shared photographic treatment. Apply to photos, outside of UI and logos. */
+:root { --hi-photo-film: url("/assets/photo-film.svg#look"); }
+
+body :is(
+  .hero-image,
+  .solution-photo img,
+  .guide-panel > img,
+  #hi-map nav img,
+  #hi-tour .hi-next img,
+  img[src*="/assets/streams-"][src$=".webp"],
+  img[src*="/images/iptv-hero-cinematic."],
+  img[src*="/images/scene-"],
+  img[src*="/netzwerk/images/"],
+  .signal-visual img,
+  .modernize-image img,
+  .hero-media img[src*="scene-"],
+  .story-bg img[src*="scene-"],
+  .omni-room-scene img,
+  .contact-media img[src*="scene-"],
+  .ds-photos img,
+  .ds-gallery img,
+  #ds-view img,
+  .ds-screen .dish,
+  .support-overview > img,
+  .process-intro img
+) {
+  filter: var(--hi-photo-film);
+}
+
+/* Keep the contrast already tuned for the people in the Guest Journey hero. */
+body .hero-media img[src*="scene-"] { filter: brightness(1.15) contrast(.95) var(--hi-photo-film); }
+/* The story already has its own grain overlay, so only add the colour grade. */
+body .story-bg img[src*="scene-"] { filter: saturate(.92) contrast(.975); }
+body .ds-intro::before { filter: var(--hi-photo-film); }
+
+body .ds-room { isolation: isolate; }
+body .ds-room::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: inherit;
+  filter: var(--hi-photo-film);
+}
+
+@media (min-width: 761px) {
+  body main .support-hero { background-image: none; }
+  body main .support-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    background: url("/service-support/desk.webp") 76% top / cover no-repeat;
+    filter: var(--hi-photo-film);
+  }
+}
+@media (min-width: 761px) and (max-width: 950px) {
+  body main .support-hero::after { background-position: 80% top; }
+}
+@media (max-width: 760px) {
+  body main .support-hero::before { filter: var(--hi-photo-film); }
+}

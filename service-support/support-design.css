@@ -1,0 +1,50 @@
+main .support-hero{background:#091522 url(desk.webp) 64% center/cover no-repeat;display:flex;min-height:max(720px,100svh);align-items:center;padding:130px 6vw 95px}
+main .support-hero::before{inset:0;position:absolute;width:auto;height:auto;border:0;border-radius:0;background:linear-gradient(90deg,#071421fa,#081625ce 35%,transparent 72%),linear-gradient(0deg,#04101bb0,transparent 30%);transform:none;animation:none}
+.support-hero-grid{display:none}
+.support-hero .support-hero-copy{width:min(52vw,870px);max-width:none}
+main .support-hero h1{font-size:clamp(44px,5.8vw,96px);line-height:1.04;text-wrap:balance}
+main .support-hero-copy>p{color:#ebeff4;max-width:49ch}
+main .support-benefits,main .support-process{background:#f3f6f8}
+.support-overview{display:grid;grid-template-columns:2fr 3fr;gap:22px;align-items:stretch}
+.support-overview>img,.process-intro img{width:100%;display:block;border-radius:20px;object-fit:cover}
+.support-overview>img{height:100%;min-height:0;object-position:48% center}
+.process-intro img{margin-top:28px;aspect-ratio:1.85}
+.support-overview .benefit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0}
+.support-overview .benefit-card{padding:clamp(18px,2vw,36px);min-height:225px;background:white;box-shadow:0 6px 24px #11213206;border-color:#dce4e9}
+.support-overview .benefit-card>span{position:absolute;right:24px;top:24px;color:#64778a;font-size:12px}
+.hi-symbol{width:32px;height:32px;display:block;color:#213f55}
+.support-overview .benefit-card h3{margin:28px 0 10px;font-size:clamp(19px,1.55vw,27px);line-height:1.17;letter-spacing:-.035em;overflow-wrap:anywhere}
+.support-overview .benefit-card p,main .process-line article p{font-size:15px;color:#4a5965;line-height:1.6}
+main .process-line article>span{display:grid;place-items:center;border-radius:12px;background:#edf3f6;width:44px;height:44px}
+.process-line .hi-symbol{width:24px;height:24px}
+main .sla-section{background:#0a1623}
+main .sla-section .sla-card{background:#132537;border:1px solid #35495c;border-radius:20px}
+main .sla-section .sla-card:last-child{background:linear-gradient(135deg,#21394c,#122436);border-top:3px solid #badf39}
+main .sla-card li{color:#e0e8ed;font-size:15px}
+main .sla-card>p{color:#c4cfd8;font-size:14px}
+@media(max-width:1050px){
+ .support-overview{grid-template-columns:1fr}
+ .support-overview>img{height:clamp(250px,43vw,450px);object-position:50% 38%}
+ main .support-hero{background-position:70% center}
+ main .support-hero .hero-actions{flex-wrap:wrap}
+}
+@media(max-width:760px){
+ main .support-hero{display:block;min-height:0;padding:0 6vw 85px;background:#081522}
+ main .support-hero:before{position:relative;display:block;height:calc(64px + 78vw);margin-inline:-6vw;background:linear-gradient(0deg,#081522 1%,transparent 30%),url(desk.webp) 84% bottom/auto calc(100% - 62px) no-repeat}
+ .support-hero .support-hero-copy{width:100%}
+ main .support-hero h1{font-size:clamp(34px,10.1vw,56px);margin:14px 0}
+ main .support-hero-copy>p{font-size:15px}
+ main .support-hero .hero-status{bottom:28px}
+ .support-overview .benefit-grid{grid-template-columns:1fr}
+ .support-overview .benefit-card{min-height:0;padding:22px}
+ .support-overview .benefit-card h3{margin-top:18px;font-size:23px}
+}
+main .sla-symbol{display:grid;place-items:center;border-radius:13px;border-color:#ffffff30;background:#ffffff08}
+main .sla-symbol .hi-symbol{color:#c1ea54;width:28px;height:28px}
+main .process-line article:after{display:none}
+@media(min-width:761px){
+ main .support-hero{background-position:76% top;background-color:#091522;border-top:71px solid #091522;min-height:max(750px,100svh);padding-block:80px}
+}
+@media(min-width:761px) and (max-width:950px){
+ main .support-hero{background-position:80% top}
+}

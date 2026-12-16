@@ -19,6 +19,10 @@ function setStory(index){
   $$('.story-copy').forEach((el,i)=>el.classList.toggle('active',i===index));
   $$('[data-device]').forEach((el,i)=>el.classList.toggle('active',i===index));
   $$('.rail-stops span').forEach((el,i)=>el.classList.toggle('active',i===index));
+  $('[data-stage-jump]').forEach((link, step) => {
+    if (step === index) link.setAttribute('aria-current', 'step');
+    else link.removeAttribute('aria-current');
+  });
   const d=storyData[index];$('#orbLabel').textContent=d.label;$('#metricLabel').textContent=d.metric;$('#metricValue').textContent=d.value;$('#stageCurrent').textContent=d.counter;
 }
 

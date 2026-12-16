@@ -57,6 +57,13 @@ function setLanguage(language){
   const dictionary=translations[lang];
   document.documentElement.lang=lang==="de"?"de-CH":lang;
   document.querySelectorAll("[data-i18n]").forEach(element=>{const value=dictionary[element.dataset.i18n];if(value)element.innerHTML=value});
+  const teamCopy = { de:['Über uns','Unser Team'], en:['About','Our team'], fr:['À propos','Notre équipe'], it:['Chi siamo','Il nostro team'] }[lang];
+  document.querySelectorAll('[data-team-link]').forEach((link, index) => { link.textContent = teamCopy[index]; });
+  const skipLink = document.querySelector('.hi-skip');
+  if (skipLink) skipLink.textContent = {
+    de: 'Zum Hauptinhalt', en: 'Skip to main content',
+    fr: 'Aller au contenu principal', it: 'Vai al contenuto principale'
+  }[lang];
   languageButtons.forEach(button=>button.classList.toggle("active",button.dataset.lang===lang));
   languageButtons.forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.lang===lang)));
   const url=new URL(window.location.href);url.searchParams.set("lang",lang);history.replaceState({},"",url);

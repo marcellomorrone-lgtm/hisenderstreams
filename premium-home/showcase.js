@@ -3,3 +3,13 @@ function refreshMotionLabel(){const lang=document.documentElement.lang.slice(0,2
 motionButtons.forEach(button=>button.addEventListener('click',()=>{document.body.classList.toggle('motion-paused');refreshMotionLabel()}));
 new MutationObserver(refreshMotionLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 refreshMotionLabel();
+
+const marquees = document.querySelectorAll('.marquee');
+if ('IntersectionObserver' in window) {
+  const visibility = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      entry.target.classList.toggle('marquee-offscreen', !entry.isIntersecting);
+    }
+  });
+  for (const marquee of marquees) visibility.observe(marquee);
+}

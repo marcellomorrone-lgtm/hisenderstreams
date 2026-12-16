@@ -198,3 +198,24 @@ html { scroll-padding-top:80px; }
   .hero-product > img,.hero-product .product-chip,.story-device > img.active,
   .story-device .device-interlude.active,.story-device .device-metric{animation:none}
 }
+/* Keep the caption in its own row, below the floating device. */
+.story-device{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;align-items:center;justify-items:center;row-gap:18px}
+.story-device>img[data-device],.story-device>img[data-device="5"]{height:100%;width:100%;min-height:0;min-width:0;max-height:min(100%,58.3svh,539px);object-fit:contain;object-position:center bottom;align-self:end}
+.story-device .device-interlude{align-self:center;max-height:100%}
+.hero-product .product-chip,.story-device .device-metric{background:rgba(12,25,34,.72);backdrop-filter:blur(14px);border:1px solid #ffffff40;border-radius:13px;box-shadow:0 8px 22px #0002;animation:none;transform:none;translate:none;padding:11px 16px;color:white;gap:4px;align-items:center;text-align:center}
+.story-device .device-metric{display:flex;flex-direction:column;justify-content:center;max-width:100%}
+.hero-product .product-chip{display:flex;flex-direction:column;width:max-content;max-width:100%;margin:0 auto}
+.hero-product .product-chip i{display:none}
+.hero-product .product-chip span,.story-device .device-metric small{color:#e0e8ed;font-size:10px;letter-spacing:.09em;text-transform:uppercase;line-height:1.25}
+.hero-product .product-chip strong,.story-device .device-metric strong{color:#d2f577;font-size:clamp(16px,1.5vw,23px);line-height:1.1;letter-spacing:-.025em}
+.hero-product .product-chip strong{font-size:14px}
+@media(max-width:760px){
+ .story-device{row-gap:12px;top:calc(var(--scene-top) + 54px)}
+ .hero-product .product-chip,.story-device .device-metric{padding:7px 6px;border-radius:10px;gap:3px}
+ .hero-product .product-chip span,.story-device .device-metric small{font-size:8px}
+ .hero-product .product-chip strong,.story-device .device-metric strong{font-size:13px}
+}
+@media(min-width:761px) and (max-width:1050px){
+ .story-bg[data-bg="0"] img{object-position:87% top}
+ .sticky-stage{--scene-side:22vw}
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="look" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" type="saturate" values=".92"/>
+    <feComponentTransfer result="tone">
+      <feFuncR type="linear" slope=".975" intercept=".018"/>
+      <feFuncG type="linear" slope=".97" intercept=".016"/>
+      <feFuncB type="linear" slope=".96" intercept=".015"/>
+    </feComponentTransfer>
+    <feTurbulence type="fractalNoise" baseFrequency=".83" numOctaves="3" stitchTiles="stitch" seed="12"/>
+    <feColorMatrix type="matrix" values=".33 .33 .34 0 0  .33 .33 .34 0 0  .33 .33 .34 0 0  0 0 0 0 .22"/>
+    <feBlend in2="tone" mode="soft-light"/>
+    <feComposite in2="SourceAlpha" operator="in"/>
+  </filter>
+</svg>

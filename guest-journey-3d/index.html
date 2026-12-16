@@ -12,9 +12,11 @@
   <link rel="stylesheet" href="app.css">
   <link rel="stylesheet" href="refinement.css">
   <link rel="stylesheet" href="/senderstreams-theme.css">
-  <link rel="stylesheet" href="portfolio.css?v=7">
-<link rel="stylesheet" href="/corporate-footer.css"><link rel="stylesheet" href="/tour.css"><script defer src="/tour.js"></script></head>
-<body>
+  <link rel="stylesheet" href="portfolio.css?v=8">
+<link rel="stylesheet" href="/corporate-footer.css"><link rel="stylesheet" href="/tour.css?v=loesungsmenue"><script defer src="/tour.js?v=loesungsmenue"></script><link rel="stylesheet" href="/locales/site-language.css">
+<script defer src="/locales/site-language.js"></script>
+</head>
+<body><a class="hi-skip" href="#top">Zum Hauptinhalt</a>
   <canvas id="ambient" aria-hidden="true"></canvas>
   <div class="cursor-glow" aria-hidden="true"></div>
   <div class="page-progress" aria-hidden="true"><i></i></div>
@@ -26,9 +28,9 @@
     <button class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span></button>
   </header>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
     <section class="hero">
-      <div class="hero-media" aria-hidden="true"><img src="assets/scene-before.png" alt=""><div class="hero-wash"></div></div>
+      <div class="hero-media" aria-hidden="true"><img fetchpriority="high" src="assets/scene-before.webp" alt=""><div class="hero-wash"></div></div>
       <div class="hero-grain" aria-hidden="true"></div>
       <div class="hero-inner">
         <div class="hero-copy reveal">
@@ -38,7 +40,7 @@
           <div class="hero-actions"><a class="button button-lime magnetic" href="#story"><span>Journey erleben</span><b>↓</b></a><a class="quiet-link" href="#impact">Potenzial berechnen <b>↗</b></a></div>
         </div>
         <div class="hero-product reveal" data-delay="200">
-          <div class="product-aura"></div><img src="assets/before-cutout.png" alt="Hotelinnovativ Pre-Arrival Guest App"><div class="product-chip"><i>✦</i><span>Umsatzmoment</span><strong>Private Transfer · CHF&nbsp;250</strong></div>
+          <div class="product-aura"></div><img fetchpriority="high" src="assets/before-cutout.webp" alt="Hotelinnovativ Pre-Arrival Guest App"><div class="product-chip"><i>✦</i><span>Umsatzmoment</span><strong>Private Transfer · CHF&nbsp;250</strong></div>
         </div>
       </div>
       <div class="hero-bottom"><div><strong>01–05</strong><span>Eine Journey.<br>Jeder Moment verbunden.</span></div><div class="scroll-hint"><span>Scrollen, um die Reise zu starten</span><i></i></div></div>
@@ -48,18 +50,18 @@
       <p class="eyebrow reveal"><span></span> Persönlich. Effizient. Profitabel.</p>
       <h2 class="reveal">Eine einzige digitale Ebene begleitet <em>Anna</em> durch ihre gesamte Reise – und Ihr Team bleibt genau dort präsent, wo Gastfreundschaft zählt.</h2>
       <div class="manifesto-stats reveal"><div><strong data-count="5">0</strong><span>Touchpoints</span></div><div><strong data-count="1">0</strong><span>Plattform</span></div><div><strong data-count="24">0</strong><span>/7 Guest Experience</span></div></div>
-      <nav class="journey-index" aria-label="Etappen der Guest Journey"><ol><li><a href="#before" data-stage-jump="0"><span aria-hidden="true">01</span><span>Vor dem Aufenthalt</span></a></li><li><a href="#arrival" data-stage-jump="1"><span aria-hidden="true">02</span><span>Anreise</span></a></li><li><a href="#checkin" data-stage-jump="2"><span aria-hidden="true">03</span><span>Check-in</span></a></li><li><a href="#stay" data-stage-jump="3"><span aria-hidden="true">04</span><span>Aufenthalt</span></a></li><li><a href="#checkout" data-stage-jump="4"><span aria-hidden="true">05</span><span>Check-out</span></a></li><li><a href="#after" data-stage-jump="5"><span aria-hidden="true">06</span><span>Nach dem Aufenthalt</span></a></li></ol></nav>
+      <nav class="journey-index" aria-label="Etappen der Guest Journey"><ol><li><a href="#before" data-stage-jump="0" aria-current="step"><span aria-hidden="true">01</span><span>Vor dem Aufenthalt</span></a></li><li><a href="#arrival" data-stage-jump="1"><span aria-hidden="true">02</span><span>Anreise</span></a></li><li><a href="#checkin" data-stage-jump="2"><span aria-hidden="true">03</span><span>Check-in</span></a></li><li><a href="#stay" data-stage-jump="3"><span aria-hidden="true">04</span><span>Aufenthalt</span></a></li><li><a href="#checkout" data-stage-jump="4"><span aria-hidden="true">05</span><span>Check-out</span></a></li><li><a href="#after" data-stage-jump="5"><span aria-hidden="true">06</span><span>Nach dem Aufenthalt</span></a></li></ol></nav>
     </section>
 
     <section class="journey-scroll" id="story" aria-label="Die fünf Touchpoints der digitalen Guest Journey">
       <div class="sticky-stage">
         <div class="story-backgrounds" aria-hidden="true">
-          <div class="story-bg active" data-bg="0"><img src="assets/scene-before.png" alt=""></div>
-          <div class="story-bg" data-bg="1"><img src="assets/scene-arrival.png" alt=""></div>
-          <div class="story-bg" data-bg="2"><img src="assets/scene-lobby.png" alt=""></div>
-          <div class="story-bg" data-bg="3"><img src="assets/scene-room.png" alt=""></div>
-          <div class="story-bg" data-bg="4"><img src="assets/scene-checkout.png" alt=""></div>
-          <div class="story-bg" data-bg="5"><img src="assets/scene-after.png" alt=""></div>
+          <div class="story-bg active" data-bg="0"><img src="assets/scene-before.webp" alt=""></div>
+          <div class="story-bg" data-bg="1"><img src="assets/scene-arrival.webp" alt=""></div>
+          <div class="story-bg" data-bg="2"><img src="assets/scene-lobby.webp" alt=""></div>
+          <div class="story-bg" data-bg="3"><img src="assets/scene-room.webp" alt=""></div>
+          <div class="story-bg" data-bg="4"><img src="assets/scene-checkout.webp" alt=""></div>
+          <div class="story-bg" data-bg="5"><img src="assets/scene-after.webp" alt=""></div>
         </div>
         <div class="cinema-wash"></div><div class="story-grain"></div>
 
@@ -82,12 +84,12 @@
 
         <div class="story-device" aria-label="Original Hotelinnovativ Produktansicht">
           <div class="device-glow"></div>
-          <img class="active" data-device="0" src="assets/before-cutout.png" alt="Pre-Arrival Angebote in der Hotelinnovativ Guest App">
+          <img class="active" data-device="0" src="assets/before-cutout.webp" alt="Pre-Arrival Angebote in der Hotelinnovativ Guest App">
           <div class="device-interlude" data-device="1"><span>LIVE</span><strong>Chauffeur ist eingetroffen</strong><small>ETA · jetzt</small></div>
-          <img data-device="2" src="assets/mobile-key-cutout.png" alt="Hotelinnovativ Mobile Key für Zimmer 202">
-          <img data-device="3" src="assets/guest-app-cutout.png" alt="Hotelinnovativ Guest App mit Hotelservices">
-          <img data-device="4" src="assets/checkout-cutout.png" alt="Hotelinnovativ digitaler Check-out">
-          <img data-device="5" src="assets/after-stay-v2-cutout.png" alt="Hotelinnovativ After-Stay Angebot">
+          <img data-device="2" src="assets/mobile-key-cutout.webp" alt="Hotelinnovativ Mobile Key für Zimmer 202">
+          <img data-device="3" src="assets/guest-app-cutout.webp" alt="Hotelinnovativ Guest App mit Hotelservices">
+          <img data-device="4" src="assets/checkout-cutout.webp" alt="Hotelinnovativ digitaler Check-out">
+          <img data-device="5" src="assets/after-stay-v2-cutout.webp" alt="Hotelinnovativ After-Stay Angebot">
           <div class="device-metric"><small id="metricLabel">UPSELL CONVERSION</small><strong id="metricValue">+12.4%</strong></div>
         </div>
 
@@ -102,8 +104,8 @@
         <article class="value-card wide dark"><div><small>01 · ORCHESTRIERUNG</small><h3>Ein Profil.<br>Jeder Touchpoint.</h3><p>PMS, POS, Payment, GRMS, Mobile Key und Kommunikation arbeiten als ein System.</p></div><div class="network"><i class="network-line a"></i><i class="network-line b"></i><i class="network-line c"></i><i class="network-line d"></i><img src="assets/hotelinnovativ-pictogram.png" alt="Hotelinnovativ Piktogramm"><span class="node n1">PMS</span><span class="node n2">POS</span><span class="node n3">KEY</span><span class="node n4">GRMS</span></div></article>
         <article class="value-card lime"><small>02 · RELEVANZ</small><h3>Das richtige Angebot.<br>Im richtigen Moment.</h3><strong>+8.3%</strong><span>Upsell Conversion</span></article>
         <article class="value-card relief-card"><small>03 · ENTLASTUNG</small><div class="relief-automation"><div class="relief-flow"><span class="task-in">Gastanfrage <i>•••</i></span><span class="auto-core"><img src="assets/hotelinnovativ-pictogram.png" alt=""></span><span class="task-out">Automatisch gelöst <i>✓</i></span></div><div class="relief-queue"><span>Routine</span><i><b></b></i><em>läuft automatisch</em></div></div><div class="relief-copy"><h3>Routine läuft.<br>Gastfreundschaft bleibt.</h3><p>Wiederkehrende Anfragen werden sofort beantwortet. Ihr Team gewinnt Zeit für den persönlichen Moment.</p></div><div class="relief-stat"><strong>−35%</strong><span>Antwortzeit</span></div></article>
-        <article class="value-card wide white-label-card"><div class="wl-copy"><small>04 · WHITE LABEL</small><h3>Ihre App.<br>Ihre Marke.</h3><p>Logo, Farben, Bildwelt und Tonalität werden vollständig an das Corporate Design Ihres Hotels angepasst.</p><div class="ci-swatches"><i></i><i></i><i></i><span>Live Brand Studio</span></div></div><div class="brand-builder"><div class="builder-panel"><span>BRAND STUDIO</span><label>Hotel-Logo <b class="alpine-badge">A</b></label><label>Primärfarbe <i class="color-value">#123D2D</i></label><label>Akzent <i class="accent-value">#B5DB36</i></label><small>✓ CI synchronisiert</small></div><div class="brand-app"><div class="brand-app-head"><b class="alpine-badge">A</b><span>ALPINE GRAND<small>Lucerne</small></span><i>☰</i></div><div class="brand-app-hero"><img src="assets/scene-room.png" alt="Hotelzimmer"><strong>Willkommen,<br>Anna.</strong></div><div class="brand-app-services"><span>Dining <b>↗</b></span><span>Spa <b>↗</b></span><span>Services <b>↗</b></span></div></div></div></article>
-        <article class="value-card omnichannel-card real-devices-card room-experience-card"><div class="omni-copy"><small>05 · OMNICHANNEL</small><h3>Eine Oberfläche.<br>Ein echtes Hotelerlebnis.</h3><p>TV, Tablet und Smartphone werden zu einer durchgängigen Guest Experience – sichtbar, verständlich und selbstverständlich im Zimmer präsent.</p><div class="omni-room-status"><i></i><span>Alle Screens live synchronisiert</span></div></div><figure class="omni-room-scene"><img src="assets/omnichannel-room-anna-v2.png" alt="Anna entspannt in einem Premium-Hotelzimmer mit Hotel-TV, Smartphone auf dem Bett und Tablet auf dem Nachttisch"><span class="room-scene-glow"></span></figure></article>
+        <article class="value-card wide white-label-card"><div class="wl-copy"><small>04 · WHITE LABEL</small><h3>Ihre App.<br>Ihre Marke.</h3><p>Logo, Farben, Bildwelt und Tonalität werden vollständig an das Corporate Design Ihres Hotels angepasst.</p><div class="ci-swatches"><i></i><i></i><i></i><span>Live Brand Studio</span></div></div><div class="brand-builder"><div class="builder-panel"><span>BRAND STUDIO</span><label>Hotel-Logo <b class="alpine-badge">A</b></label><label>Primärfarbe <i class="color-value">#123D2D</i></label><label>Akzent <i class="accent-value">#B5DB36</i></label><small>✓ CI synchronisiert</small></div><div class="brand-app"><div class="brand-app-head"><b class="alpine-badge">A</b><span>ALPINE GRAND<small>Lucerne</small></span><i>☰</i></div><div class="brand-app-hero"><img src="assets/scene-room.webp" alt="Hotelzimmer"><strong>Willkommen,<br>Anna.</strong></div><div class="brand-app-services"><span>Dining <b>↗</b></span><span>Spa <b>↗</b></span><span>Services <b>↗</b></span></div></div></div></article>
+        <article class="value-card omnichannel-card real-devices-card room-experience-card"><div class="omni-copy"><small>05 · OMNICHANNEL</small><h3>Eine Oberfläche.<br>Ein echtes Hotelerlebnis.</h3><p>TV, Tablet und Smartphone werden zu einer durchgängigen Guest Experience – sichtbar, verständlich und selbstverständlich im Zimmer präsent.</p><div class="omni-room-status"><i></i><span>Alle Screens live synchronisiert</span></div></div><figure class="omni-room-scene"><img src="assets/omnichannel-room-anna-v2.webp" alt="Anna entspannt in einem Premium-Hotelzimmer mit Hotel-TV, Smartphone auf dem Bett und Tablet auf dem Nachttisch"><span class="room-scene-glow"></span></figure></article>
       </div>
     </section>
 
@@ -121,7 +123,7 @@
     <section class="integration-band"><p>NAHTLOS VERBUNDEN MIT</p><div class="marquee"><div><span>OPERA</span><span>MEWS</span><span>protel</span><span>SHIJI</span><span>Clock PMS+</span><span>Stayntouch</span><span>RENTLIO</span><span>OPERA</span><span>MEWS</span><span>protel</span><span>SHIJI</span><span>Clock PMS+</span></div></div><small>und über 200 weiteren PMS-, POS-, Payment-, GRMS- und Mobile-Key-Lösungen.</small></section>
 
     <section class="contact section-shell" id="contact">
-      <div class="contact-panel reveal"><div class="contact-media"><img src="assets/scene-arrival.png" alt="Ankunft im Luxushotel"><div></div></div><div class="contact-content"><p class="eyebrow light"><span></span> Ihre Journey beginnt hier</p><h2>Bereit für den<br><em>Wow-Moment?</em></h2><p>30 Minuten. Ihr Hotel. Ihre Chancen. Gemeinsam entwickeln wir eine Guest Journey, an die sich Ihre Gäste erinnern.</p><div class="contact-links"><a href="mailto:sales@hotelinnovativ.ch">sales@hotelinnovativ.ch ↗</a><a href="tel:+41417666868">+41 41 766 68 68 ↗</a></div><a class="button button-lime magnetic" href="mailto:sales@hotelinnovativ.ch"><span>Projekt besprechen</span><b>↗</b></a></div></div>
+      <div class="contact-panel reveal"><div class="contact-media"><img src="assets/scene-arrival.webp" alt="Ankunft im Luxushotel"><div></div></div><div class="contact-content"><p class="eyebrow light"><span></span> Ihre Journey beginnt hier</p><h2>Bereit für den<br><em>Wow-Moment?</em></h2><p>30 Minuten. Ihr Hotel. Ihre Chancen. Gemeinsam entwickeln wir eine Guest Journey, an die sich Ihre Gäste erinnern.</p><div class="contact-links"><a href="mailto:sales@hotelinnovativ.ch">sales@hotelinnovativ.ch ↗</a><a href="tel:+41417666868">+41 41 766 68 68 ↗</a></div><a class="button button-lime magnetic" href="mailto:sales@hotelinnovativ.ch"><span>Projekt besprechen</span><b>↗</b></a></div></div>
     </section>
   </main>
 
@@ -157,6 +159,6 @@
     </div>
   </div>
 </footer>
-  <script src="app.js?v=portfolio-4"></script>
+  <script src="app.js?v=portfolio-5"></script>
 </body>
 </html>

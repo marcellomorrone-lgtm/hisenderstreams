@@ -96,3 +96,5 @@
   line-height:1.25;
   text-align:center;
 }
+
+.marquee-offscreen .marquee-track { animation-play-state: paused; }
