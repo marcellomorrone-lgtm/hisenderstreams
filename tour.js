@@ -61,7 +61,10 @@
     }
     const tour = document.createElement('div');
     tour.id = 'hi-tour';
-    if (footer && current >= 0) footer.before(tour);
+    if (footer && current >= 0) {
+      const guide = current === 0 && document.getElementById('projektweg');
+      (guide || footer).before(tour);
+    }
     const panel = document.createElement('dialog');
     panel.id = 'hi-map';
     panel.setAttribute('aria-labelledby','hi-map-title');
@@ -127,6 +130,11 @@
         if (copy[lang]) link.searchParams.set('lang',lang);
         return link.href;
       });
+      const brand = document.querySelector('header.hi-site-header > a:is(.brand, .original-logo)');
+      if (brand) {
+        brand.href = href[0];
+        brand.setAttribute('aria-label', 'Hotelinnovativ – ' + back);
+      }
       const teamUrl = new URL('/team/',origin);
       teamUrl.searchParams.set('lang',lang);
       const n = subpage ? 5 : (current+1)%7;
