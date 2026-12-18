@@ -19,7 +19,7 @@ function setStory(index){
   $$('.story-copy').forEach((el,i)=>el.classList.toggle('active',i===index));
   $$('[data-device]').forEach((el,i)=>el.classList.toggle('active',i===index));
   $$('.rail-stops span').forEach((el,i)=>el.classList.toggle('active',i===index));
-  $('[data-stage-jump]').forEach((link, step) => {
+  $$('[data-stage-jump]').forEach((link, step) => {
     if (step === index) link.setAttribute('aria-current', 'step');
     else link.removeAttribute('aria-current');
   });
@@ -28,22 +28,22 @@ function setStory(index){
 
 function onScroll(){
   if(rafPending)return;rafPending=true;requestAnimationFrame(()=>{
+    rafPending=false;
     const max=document.documentElement.scrollHeight-innerHeight;pageProgress.style.height=(scrollY/max*100)+'%';header.classList.toggle('scrolled',scrollY>40);
-    const rect=journey.getBoundingClientRect(),travel=journey.offsetHeight-innerHeight;
-    if(rect.top<=0&&rect.bottom>=innerHeight){
+    const rect=journey.getBoundingClientRect(),stageHeight=sticky.offsetHeight,travel=journey.offsetHeight-stageHeight;
+    if(travel>0&&rect.top<=0&&rect.bottom>=stageHeight){
       const p=Math.min(1,Math.max(0,-rect.top/travel));sticky.style.setProperty('--story-progress',p);
       setStory(Math.min(5,Math.floor(p*6)));
       const local=(p*6)%1;
       const device=$('[data-device].active');if(device)device.style.setProperty('--local-progress',local);
     }
-    rafPending=false;
   })
 }
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 function goToStage(index, behavior) {
   const top=journey.getBoundingClientRect().top+scrollY;
-  const travel=journey.offsetHeight-innerHeight;
+  const travel=journey.offsetHeight-sticky.offsetHeight;
   scrollTo({top:top+travel*index/storyData.length+2,behavior});
 }
 
